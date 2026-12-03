@@ -27,8 +27,8 @@ No API key is needed.
 |---|---|
 | `index.html` | Search form and the forecast results below it |
 | `saved.html` | Saved plans with filters, sorting and an average score |
-| `about.html` | About page (empty for now) |
-| `contact.html` | Contact page (empty for now) |
+| `about.html` | About the project: how it works, the score guide and the features |
+| `contact.html` | Team contact cards |
 
 Every page has a light/dark theme toggle in the header. The choice is remembered.
 

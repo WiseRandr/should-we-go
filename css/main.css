@@ -399,6 +399,109 @@ main {
   gap: var(--space-2);
 }
 
+/* About + Contact */
+.info-page {
+  padding-block: var(--space-6) var(--space-7);
+}
+
+.info-page__intro {
+  max-width: 44rem;
+  margin-bottom: var(--space-6);
+}
+
+.info-page__intro h1 {
+  font-size: var(--fs-3xl);
+  margin-block: var(--space-2) var(--space-3);
+}
+
+.info-page__lead {
+  font-size: var(--fs-lg);
+  color: var(--text-muted);
+}
+
+.info-grid,
+.contact-grid {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.info-grid {
+  grid-template-columns: 1fr 1fr;
+}
+
+.contact-grid {
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+}
+
+.info-grid__wide {
+  grid-column: 1 / -1;
+}
+
+.info-steps {
+  display: grid;
+  gap: var(--space-2);
+  padding-left: var(--space-5);
+}
+
+.score-guide {
+  display: grid;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
+}
+
+.score-guide li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.score-guide .badge {
+  min-width: 5rem;
+  text-align: center;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--space-3);
+}
+
+.feature-grid > div {
+  padding: var(--space-4);
+  background: var(--bg-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.feature-grid h3 {
+  font-size: 1rem;
+  margin-bottom: var(--space-1);
+}
+
+.feature-grid p {
+  color: var(--text-muted);
+}
+
+.info-page__note,
+.contact-note {
+  margin-top: var(--space-5);
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+}
+
+.contact-card h2 {
+  font-size: var(--fs-lg);
+}
+
+.contact-card__detail {
+  margin-top: var(--space-2);
+}
+
+.contact-card__detail span {
+  display: inline-block;
+  width: 1.25rem;
+  color: var(--accent);
+}
+
 /* Tablet */
 @media (max-width: 860px) {
   .search-form {
@@ -418,6 +521,7 @@ main {
   }
 
   .verdict-grid,
+  .info-grid,
   .toolbar {
     grid-template-columns: 1fr;
   }

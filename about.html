@@ -23,19 +23,119 @@
             <ul class="nav" role="list">
               <li><a class="nav__link" href="index.html">Plan</a></li>
               <li><a class="nav__link" href="saved.html">Saved plans</a></li>
-              <li><a class="nav__link" href="about.html" aria-current="page">About</a></li>
+              <li>
+                <a class="nav__link" href="about.html" aria-current="page"
+                  >About</a
+                >
+              </li>
               <li><a class="nav__link" href="contact.html">Contact</a></li>
             </ul>
           </nav>
-          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme">🌙</button>
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch theme"
+          >
+            🌙
+          </button>
         </div>
       </div>
     </header>
 
-    <main class="container"></main>
+    <main class="container info-page">
+      <section class="info-page__intro">
+        <p class="eyebrow">About the project</p>
+        <h1>Planning your next outdoor day</h1>
+        <p class="info-page__lead">
+          Should We Go? is an outdoor activity planner we have created that is
+          gonna help you decide whether or not the weather is suitable for your
+          selected plans. Instead of checking all these weather details
+          yourself, you may choose a city, activity and a day to get an easy,
+          quick and simple recommendation.
+        </p>
+      </section>
+
+      <section class="info-grid" aria-label="How the planner works">
+        <article class="card">
+          <h2 class="card__title">How it works!</h2>
+          <ol class="info-steps">
+            <li>Enter the city you want to do the activity in!</li>
+            <li>Choose an activity and day from the options available.</li>
+            <li>
+              Check the forecast to see your suitability score, weather
+              details, warnings and packing advice.
+            </li>
+          </ol>
+        </article>
+
+        <article class="card">
+          <h2 class="card__title">Your activity score</h2>
+          <p>
+            Each plan gets a score out of 100 based on the weather details for
+            your selected activity.
+          </p>
+          <ul class="score-guide" role="list">
+            <li>
+              <span class="badge badge--go">70-100</span>Go - Conditions look
+              good
+            </li>
+            <li>
+              <span class="badge badge--maybe">40-69</span>Maybe - Might not be
+              ideal
+            </li>
+            <li>
+              <span class="badge badge--nogo">0-39</span>Stay home - Conditions
+              are NOT ideal, it's best to stay home boss
+            </li>
+          </ul>
+          <p class="muted">
+            The score considers temperature, chance of rain, wind, UV index and
+            humidity. Each activity has its own weather preferences.
+          </p>
+        </article>
+
+        <article class="card info-grid__wide">
+          <h2 class="card__title">Features</h2>
+          <div class="feature-grid">
+            <div>
+              <h3>Weather details</h3>
+              <p>
+                See the forecast info we used to evaluate your selected day and
+                activity
+              </p>
+            </div>
+            <div>
+              <h3>Warnings and advice</h3>
+              <p>
+                Find out what conditions are affecting your activity and what you
+                need to bring
+              </p>
+            </div>
+            <div>
+              <h3>Saved plans</h3>
+              <p>
+                Save your plans in the browser, then filter, sort, reopen or
+                delete them later on
+              </p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <p class="info-page__note">
+        Weather forecasts were provided by
+        <a href="https://open-meteo.com/" target="_blank" rel="noopener"
+          >Open-Meteo</a
+        >. Remember to use your own judgment when you make outdoor plans btw...
+      </p>
+    </main>
 
     <footer class="site-footer">
-      <p>Should We Go? · CPAN 113 Group 5 · Weather data by <a href="https://open-meteo.com/">Open-Meteo</a></p>
+      <p>
+        Should We Go? · CPAN 113 Group 5 · Weather data by
+        <a href="https://open-meteo.com/">Open-Meteo</a>
+      </p>
     </footer>
   </body>
 </html>
