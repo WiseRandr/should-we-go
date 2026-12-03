@@ -493,13 +493,23 @@ main {
 }
 
 .contact-card__detail {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
   margin-top: var(--space-2);
 }
 
 .contact-card__detail span {
-  display: inline-block;
   width: 1.25rem;
+  font-size: 1.1rem;
+  line-height: 1;
+  text-align: center;
   color: var(--accent);
+}
+
+/* The ✉ glyph is drawn smaller than ☎ in most fonts */
+.contact-card__detail:has(a[href^="mailto:"]) span {
+  font-size: 1.5rem;
 }
 
 /* Tablet */
