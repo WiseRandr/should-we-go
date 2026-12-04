@@ -22,9 +22,13 @@ const warningsList = document.getElementById("warnings-list");
 const adviceList = document.getElementById("advice-list");
 const searchError = document.getElementById("search-error");
 const savePlanButton = document.getElementById("save-plan-btn");
+const daySelect = document.getElementById("day-select");
 
 // The plan for the forecast currently on screen (used by the Save button)
 let currentPlan = null;
+
+// The last forecast loaded (used when a day card is clicked)
+let currentForecast = null;
 
 function getVerdict(score) {
   if (score >= 70) {
@@ -53,7 +57,13 @@ function resetResults() {
   searchError.hidden = true;
   resultsEmpty.hidden = true;
   resultsContent.hidden = true;
+  currentForecast = null;
 
+  clearDay();
+}
+
+// Clears the day cards and the details of the selected day
+function clearDay() {
   forecastList.innerHTML = "";
   weatherStats.innerHTML = "";
   warningsList.innerHTML = "";
@@ -123,6 +133,16 @@ async function showForecast({ city, activityId, dayIndex = 0, date = null }) {
   if (!days[selectedIndex]) {
     selectedIndex = 0;
   }
+
+  currentForecast = { place, activity, days };
+  await showDay(selectedIndex);
+}
+
+// Shows one day of the current forecast
+async function showDay(selectedIndex) {
+  const { place, activity, days } = currentForecast;
+
+  clearDay();
 
   const selectedDay = days[selectedIndex];
   const verdict = getVerdict(selectedDay.score);
@@ -277,6 +297,19 @@ savePlanButton.addEventListener("click", async () => {
   // Stop the same plan from being saved twice
   savePlanButton.textContent = "Saved ✓";
   savePlanButton.disabled = true;
+});
+
+// Clicking a day card shows that day without loading the forecast again
+forecastList.addEventListener("click", (event) => {
+  const button = event.target.closest(".forecast-card");
+
+  if (!button || !currentForecast) {
+    return;
+  }
+
+  searchError.hidden = true;
+  daySelect.value = button.dataset.day;
+  showDay(Number(button.dataset.day));
 });
 
 // On page load: show a forecast if the URL has one (Reopen from the saved plans page)
