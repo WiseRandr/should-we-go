@@ -38,27 +38,39 @@ Every page has a light/dark theme toggle in the header. The choice is remembered
 
 ```
 should-we-go/
-├── index.html, saved.html, about.html, contact.html
-├── favicon.svg, favicon.png   browser tab icon
-├── css/
-│   ├── theme.css        colours, sizes and shared styles (light + dark)
-│   └── main.css         page layouts
-├── data/
-│   ├── activities.json  activities and their weather rules
-│   └── plans.json       sample plans, loaded into localStorage on the first visit
-└── js/
-    ├── api.js           Open-Meteo city search + 7-day forecast
-    ├── ui.js            form validation and submit events
-    ├── home.js          fills the activity and day dropdowns
-    ├── forecast.js      scores the forecast and shows the results
-    ├── saved.js         saved plans list: filter, sort, reopen, delete
-    ├── storage.js       localStorage and JSON loading
-    ├── theme.js         light/dark toggle
-    └── classes/
-        ├── activity.js          Activity parent class (scoring, warnings, advice)
-        ├── hiking.js, cycling.js, picnic.js, photography.js,
-        │   running.js, camping.js, beach-day.js, walking.js
-        └── create-activity.js   picks the right class for an activity
+.
+├── css
+│   ├── main.css
+│   └── theme.css
+├── data
+│   ├── activities.json
+│   └── plans.json
+├── js
+│   ├── classes
+│   │   ├── activity.js
+│   │   ├── beach-day.js
+│   │   ├── camping.js
+│   │   ├── create-activity.js
+│   │   ├── cycling.js
+│   │   ├── hiking.js
+│   │   ├── photography.js
+│   │   ├── picnic.js
+│   │   ├── running.js
+│   │   └── walking.js
+│   ├── api.js
+│   ├── forecast.js
+│   ├── home.js
+│   ├── saved.js
+│   ├── storage.js
+│   ├── theme.js
+│   └── ui.js
+├── README.md
+├── about.html
+├── contact.html
+├── favicon.png
+├── favicon.svg
+├── index.html
+└── saved.html
 ```
 
 ## How the score works
@@ -141,4 +153,3 @@ All weather data comes from [Open-Meteo](https://open-meteo.com/). It is free fo
 
 Rowan Markou Heppell was originally responsible for the activity classes, scoring, warnings and advice. Rowan left the course, and Herinalamina Wise Randriamialison took over those tasks.
 
-Each JavaScript file should start with a comment naming its author and student number.
