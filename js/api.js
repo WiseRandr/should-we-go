@@ -1,5 +1,5 @@
 // Author: Ahmad Alsalkini
-// student number  n10041141
+// Student number: n10041141
 
 async function searchCity(city) {
   // receives the city name, async allows us to use await
@@ -77,14 +77,14 @@ const url = `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitu
 }
 
 // testing the city search and weather forecast
-console.log("----- city search -----");
+// console.log("----- city search -----");
 
-const cityData = await searchCity("Toronto"); // searches for Toronto and stores the returned city data
+// const cityData = await searchCity("Toronto"); // searches for Toronto and stores the returned city data
 
-console.log("City:",cityData.name); // prints city name
-console.log("Latitude:",cityData.latitude); // prints latitude
-console.log("Longitude:",cityData.longitude); // prints longitude
+// console.log("City:",cityData.name); // prints city name
+// console.log("Latitude:",cityData.latitude); // prints latitude
+// console.log("Longitude:",cityData.longitude); // prints longitude
 
-await getForecast(cityData.latitude,cityData.longitude); // uses the city coordinates to request the weather
+// await getForecast(cityData.latitude,cityData.longitude); // uses the city coordinates to request the weather
 
 export { searchCity, getForecast }; // allows other modules to import and use both functions
