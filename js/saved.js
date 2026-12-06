@@ -154,6 +154,12 @@ activities.forEach((activity) => {
   filterActivity.appendChild(option);
 });
 
+// Default sort from student ID n10035720:
+// sum of digits % number of sort options = (1+0+0+3+5+7+2+0) % 5 = 18 % 5 = 3 -> "Score (highest)"
+const studentId = "10035720";
+const digitSum = [...studentId].reduce((sum, digit) => sum + Number(digit), 0);
+sortPlans.selectedIndex = digitSum % sortPlans.options.length;
+
 showPlans();
 
 // Any filter or sort change redraws the list

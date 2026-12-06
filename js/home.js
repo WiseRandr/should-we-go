@@ -39,6 +39,11 @@ for (let i = 0; i < totalDays; i++) {
   daySelect.appendChild(option);
 }
 
+// Default day from student ID n10035720:
+// second-to-last digit % totalDays = 2 % 7 = 2 -> "In 2 days"
+const studentId = "10035720";
+daySelect.value = Number(studentId.at(-2)) % totalDays;
+
 // Keep the last search in the form (the page reloads with ?city=...&activity=...&day=...)
 const params = new URLSearchParams(window.location.search);
 
