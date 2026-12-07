@@ -148,8 +148,10 @@ All weather data comes from [Open-Meteo](https://open-meteo.com/). It is free fo
 | Member | Responsibilities | Files |
 |---|---|---|
 | Ahmad Alsalkini | City search and forecast requests, data normalization | `js/api.js` |
-| Mark O'Donnell | Form validation and the submit event | `js/ui.js` |
-| Herinalamina Wise Randriamialison | Activity classes and scoring, warnings and advice, storage, saved plans (save, delete, reopen, filter, sort, average score), pages and styles | `js/classes/`, `js/storage.js`, `js/forecast.js`, `js/home.js`, `js/saved.js`, `js/theme.js`, `data/`, HTML and CSS |
+| Mark O'Donnell | Form validation and the submit event, About and Contact pages | `js/ui.js`, `about.html`, `contact.html` |
+| Herinalamina Wise Randriamialison | Activity classes and scoring, warnings and advice, storage, saved plans (save, delete, reopen, filter, sort, average score), Plan and Saved plans pages, styles | `js/classes/`, `js/storage.js`, `js/forecast.js`, `js/home.js`, `js/saved.js`, `js/theme.js`, `data/`, `index.html`, `saved.html`, `css/` |
 
 Rowan Markou Heppell was originally responsible for the activity classes, scoring, warnings and advice. Rowan left the course, and Herinalamina Wise Randriamialison took over those tasks.
+
+`js/ui.js` is shared. Mark O'Donnell wrote the submit listener, `preventDefault()` and the empty-city check. Herinalamina Wise Randriamialison connected the form to `showForecast` in `js/forecast.js` and moved the "Please enter a city!" message into `#search-error`. Mark's original placeholder result card (`displayForcast` and `createDetail`) was removed.
 
